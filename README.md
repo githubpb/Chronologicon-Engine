@@ -1,4 +1,4 @@
-# Kelp Chronologicon — Node.js Backend
+# Node.js Backend
 
 This is the PostgreSQL version of the Chronologicon Engine backend.
 
@@ -17,19 +17,19 @@ npm install
 2. Create Postgres database and run DDL
 - Create DB (if not created):
 ```bash
-createdb kelp_chronologicon
+createdb chronologicon
 ```
 
 - Run the DDL:
 ```bash
 # with DATABASE_URL set, or run directly against the DB
-psql -d kelp_chronologicon -f db/schema.sql
+psql -d chronologicon -f db/schema.sql
 ```
 
 3. Configure .env
 Create `.env` and add:
 ```
-DATABASE_URL=postgres://postgres:Admin123@localhost:5432/kelp_chronologicon
+DATABASE_URL=postgres://postgres:Admin123@localhost:5432/chronologicon
 ```
 
 4. Start server

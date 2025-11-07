@@ -1,9 +1,9 @@
 -- PostgreSQL DDL for historical_events
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 
-CREATE DATABASE IF NOT EXISTS kelp_chronologicon; -- note: CREATE DATABASE with IF NOT EXISTS requires recent PG versions or use external step
+CREATE DATABASE IF NOT EXISTS chronologicon; -- note: CREATE DATABASE with IF NOT EXISTS requires recent PG versions or use external step
 -- In many environments you should create DB manually then run the schema in that DB:
--- psql -d kelp_chronologicon -f db/schema.sql
+-- psql -d chronologicon -f db/schema.sql
 
 -- Table
 CREATE TABLE IF NOT EXISTS historical_events (

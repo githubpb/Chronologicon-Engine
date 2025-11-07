@@ -16,6 +16,6 @@ app.use('/api/timeline', timelineRoutes);
 app.use('/api/events', eventsRoutes);
 app.use('/api/insights', insightsRoutes);
 
-app.get('/', (req, res) => res.send('Kelp Chronologicon API'));
+app.get('/', (req, res) => res.send('Chronologicon API'));
 
 module.exports = app;
